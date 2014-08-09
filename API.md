@@ -6,7 +6,7 @@
 
 ### Criar usuário
 
-> `POST http://petremoto.herokuapp.com/api/user/`
+> `POST http://petremoto.herokuapp.com/api/user/`  
 
 **Input**
 
@@ -16,7 +16,8 @@ Nome | Tipo | Descrição
 `password` | `string` | **Required**. Password do novo usuário.
 `firstname` | `string` | **Required**. Primeiro nome do usuário.
 `lastname` | `string` | **Required**. Sobrenome do usuário.
-`email` | `string` | **Required**. Email do usuário.
+`email` | `string` | **Required**. Email do usuário.  
+
 
 **Exemplo**
 
@@ -37,8 +38,10 @@ Nome | Tipo | Descrição
     "status": "success",
     "msg": "user created"
 }
-```
-### Editar um usuário
+```  
+
+
+### Editar um usuário  
 
 > `POST http://petremoto.herokuapp.com/api/user/edit`
 
@@ -62,15 +65,18 @@ Nome | Tipo | Descrição
 }
 ```
 
-**Resposta**
+**Resposta**  
+
 ```json
 {
     "status": "success",
     "msg": "user edited"
 }
-```
+```  
+  
 
-### Recuperar as informações de um usuário
+### Recuperar as informações de um usuário  
+
 > `GET http://petremoto.herokuapp.com/api/user`
 
 **Parêmetros**
