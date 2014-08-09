@@ -6,7 +6,7 @@
 
 ### Criar usuário
 
-> POST http://petremoto.herokuapp.com/api/user/
+> `POST http://petremoto.herokuapp.com/api/user/`
 
 **Input**
 
@@ -32,7 +32,7 @@ Nome | Tipo | Descrição
 
 ### Editar um usuário
 
-> POST http://petremoto.herokuapp.com/api/user/edit
+> `POST http://petremoto.herokuapp.com/api/user/edit`
 
 **Input**
 
