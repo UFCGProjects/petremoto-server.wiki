@@ -262,7 +262,7 @@ Nome | Tipo | Descrição
 ```  
 
 
-### (#set-status) Setar o status do dispenser
+### (#set-status)
 
 > `POST http://petremoto.herokuapp.com/api/user/dispenser/status`  
 
