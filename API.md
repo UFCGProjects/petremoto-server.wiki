@@ -271,9 +271,7 @@ Nome | Tipo | Descrição
 Nome | Tipo | Descrição
 :---: | :---: | ---
 `serial` | `string` | **Required**. Serial do dispenser.
-`staus` | `enum`* | **Required**. Novo status do dispenser.
-
-* - [`EMPTY`, `ALMOST_EMPTY`, `BLOCKED`, `OFFLINE`, `NORMAL`]
+`staus` | `enum` | **Required**. Novo status do dispenser. Um desses: `EMPTY`, `ALMOST_EMPTY`, `BLOCKED`, `OFFLINE`, `NORMAL`.
 
 **Exemplo**
 
