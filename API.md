@@ -1,7 +1,13 @@
 # Usuário
 
-1. Criar usuário
-
+1. [Criar usuário](#create_user)
+2. [Editar um usuário](#edit_user)  
+3. [Recuperar as informações de um usuário](#get_user)  
+4. [Login no sistema](#login)  
+5. [Adicionar um dispenser](#create_dispenser)
+6. [Verificar se o dispenser deve alimentar](#check_feed)
+7. [Setar o dispenser para alimentar](#set_feed)
+8. [Setar o status do dispenser](#set-status)
 
 
 ### Criar usuário
@@ -116,8 +122,6 @@ Nome | Tipo | Descrição
     }
 }
 ```
-
- 
 
 ### Login no sistema  
 
@@ -258,7 +262,7 @@ Nome | Tipo | Descrição
 ```  
 
 
-### Setar o status do dispenser
+### (#set-status) Setar o status do dispenser
 
 > `POST http://petremoto.herokuapp.com/api/user/dispenser/status`  
 
