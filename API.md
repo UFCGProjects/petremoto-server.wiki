@@ -154,3 +154,50 @@ Nome | Tipo | Descrição
     ]
 }
 ```
+
+
+## Dispenser
+
+### Adicionar um dispenser
+
+> `POST http://petremoto.herokuapp.com/api/user/dispenser`  
+
+**Input**
+
+Nome | Tipo | Descrição
+:---: | :---: | ---
+`id` | `string` | **Required**. Id do usuário.
+`serial` | `string` | **Required**. Serial do dispenser.
+`name` | `string` | **Required**. Nome do dispenser.
+
+
+**Exemplo**
+
+```json
+{
+  "id": "53e5b1d747f4150200000001",
+  "serial": "ABCDEF",
+  "name": "DispenserQuerida"
+}
+```
+
+**Resposta**
+
+```json
+{
+    "status": "success",
+    "user": {
+        "__v": 0,
+        "_id": "53e5b1d747f4150200000001",
+        "email": "matheus@gmail.com",
+        "firstname": "awesome",
+        "lastname": "sampaio",
+        "password": "idontwannathatpass",
+        "username": "matheus",
+        "dispensers": [
+            "53e5b20847f4150200000002",
+            "53e5ba8f47f4150200000009"
+        ]
+    }
+}
+```  
