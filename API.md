@@ -85,7 +85,11 @@ Nome | Tipo | Descrição
 :---: | :---: | ---
 `id` | `string` | **Required**. Id do usuário.
 
-**Resposta**
+**Exemplo**  
+
+> `http://petremoto.herokuapp.com/api/user?id=53e5b1d747f4150200000001`  
+
+**Resposta**  
 
 ```json
 {
@@ -110,5 +114,43 @@ Nome | Tipo | Descrição
             }
         ]
     }
+}
+```
+
+ 
+
+### Login no sistema  
+
+> `GET http://petremoto.herokuapp.com/api/user/login`  
+
+**Parêmetros**
+
+Nome | Tipo | Descrição
+:---: | :---: | ---
+`username` | `string` | **Required**. Username do usuário.
+`password` | `string` | **Required**. Password do usuário.
+
+**Exemplo**
+
+> `http://petremoto.herokuapp.com/api/user/login?username=matheus&password=idontwannathatpass`
+
+**Resposta**
+
+```json
+{
+    "users": [
+        {
+            "__v": 0,
+            "_id": "53e5b1d747f4150200000001",
+            "email": "matheus@gmail.com",
+            "firstname": "awesome",
+            "lastname": "sampaio",
+            "password": "idontwannathatpass",
+            "username": "matheus",
+            "dispensers": [
+                "53e5b20847f4150200000002"
+            ]
+        }
+    ]
 }
 ```
