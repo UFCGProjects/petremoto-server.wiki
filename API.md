@@ -277,7 +277,7 @@ Nome | Tipo | Descrição
 
 ```json
 {
-  "serial": "ABCDEF"
+  "serial": "ABCDEF",
   "status": "NORMAL"
 }
 ```
