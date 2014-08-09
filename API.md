@@ -30,6 +30,14 @@ Nome | Tipo | Descrição
 }
 ```
 
+**Resposta**
+
+```json
+{
+    "status": "success",
+    "msg": "user created"
+}
+```
 ### Editar um usuário
 
 > `POST http://petremoto.herokuapp.com/api/user/edit`
@@ -51,5 +59,50 @@ Nome | Tipo | Descrição
   "id": "53e5b1d747f4150200000001",
   "password": "idontwannathatpass",
   "firstname": "Awesome"
+}
+```
+
+**Resposta**
+```json
+{
+    "status": "success",
+    "msg": "user edited"
+}
+```
+
+### Recuperar as informações de um usuário
+> `GET http://petremoto.herokuapp.com/api/user`
+
+**Parêmetros**
+
+Nome | Tipo | Descrição
+:---: | :---: | ---
+`id` | `string` | **Required**. Id do usuário.
+
+**Resposta**
+
+```json
+{
+    "users": {
+        "__v": 0,
+        "_id": "53e5b1d747f4150200000001",
+        "email": "matheus@gmail.com",
+        "firstname": "matheus",
+        "lastname": "sampaio",
+        "password": "a",
+        "username": "matheus",
+        "dispensers": [
+            {
+                "name": "DispenserQuerida",
+                "serial": "ABCD",
+                "_id": "53e5b20847f4150200000002",
+                "__v": 0,
+                "last_time_check": "2014-08-09T05:30:48.693Z",
+                "last_time_fed": "2014-08-09T05:30:48.692Z",
+                "feed": false,
+                "status": "OFFLINE"
+            }
+        ]
+    }
 }
 ```
