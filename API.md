@@ -201,3 +201,90 @@ Nome | Tipo | Descrição
     }
 }
 ```  
+
+
+### Verificar se o dispenser deve alimentar
+
+> `POST http://petremoto.herokuapp.com/api/user/dispenser/check`  
+
+**Input**
+
+Nome | Tipo | Descrição
+:---: | :---: | ---
+`serial` | `string` | **Required**. Serial do dispenser.
+
+**Exemplo**
+
+```json
+{
+  "serial": "ABCDEF"
+}
+```
+
+**Resposta**
+
+```json
+{
+    "status": "success", 
+    "feed": false
+}
+```  
+
+### Setar o dispenser para alimentar
+
+> `POST http://petremoto.herokuapp.com/api/user/dispenser/feed`  
+
+**Input**
+
+Nome | Tipo | Descrição
+:---: | :---: | ---
+`serial` | `string` | **Required**. Serial do dispenser.
+
+**Exemplo**
+
+```json
+{
+  "serial": "ABCDEF"
+}
+```
+
+**Resposta**
+
+```json
+{
+    "status": "success", 
+    "msg": "1 dispenser updated"
+}
+```  
+
+
+### Setar o status do dispenser
+
+> `POST http://petremoto.herokuapp.com/api/user/dispenser/status`  
+
+**Input**
+
+Nome | Tipo | Descrição
+:---: | :---: | ---
+`serial` | `string` | **Required**. Serial do dispenser.
+`staus` | `enum`* | **Required**. Novo status do dispenser.
+
+* - [`EMPTY`, `ALMOST_EMPTY`, `BLOCKED`, `OFFLINE`, `NORMAL`]
+
+**Exemplo**
+
+```json
+{
+  "serial": "ABCDEF"
+  "status": NORMAL
+}
+```
+
+**Resposta**
+
+```json
+{
+    "status": "success",
+    "msg": "status setted"
+}
+```  
