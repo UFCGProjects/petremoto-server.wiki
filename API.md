@@ -209,7 +209,7 @@ Nome | Tipo | Descrição
 
 ### Verificar se o dispenser deve alimentar
 
-> `POST http://petremoto.herokuapp.com/api/user/dispenser/check`  
+> `GET http://petremoto.herokuapp.com/api/user/dispenser/check`  
 
 **Input**
 
@@ -243,12 +243,14 @@ Nome | Tipo | Descrição
 Nome | Tipo | Descrição
 :---: | :---: | ---
 `serial` | `string` | **Required**. Serial do dispenser.
+`feed` | `boolean` | **Required**. Boolean se o dispenser deve alimentar.
 
 **Exemplo**
 
 ```json
 {
-  "serial": "ABCDEF"
+  "serial": "ABCDEF",
+  "feed": true
 }
 ```
 
