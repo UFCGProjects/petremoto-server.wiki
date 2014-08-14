@@ -211,17 +211,19 @@ Nome | Tipo | Descrição
 
 > `GET http://petremoto.herokuapp.com/api/user/dispenser/check`  
 
-**Input**
+**Parêmetros**
 
 Nome | Tipo | Descrição
 :---: | :---: | ---
 `serial` | `string` | **Required**. Serial do dispenser.
+`refresh` | `boolean` | Se deve atualizar a ultima hora do check.
 
 **Exemplo**
 
 ```json
 {
-  "serial": "ABCDEF"
+  "serial": "ABCDEF",
+  "refresh": true
 }
 ```
 
